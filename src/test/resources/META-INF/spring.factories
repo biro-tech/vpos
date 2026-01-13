@@ -1,0 +1,4 @@
+org.springframework.test.context.ContextCustomizerFactory = \
+    com.rs.money.vpos.config.SqlTestContainersSpringContextCustomizerFactory,com.rs.money.vpos.config.\
+    TestContainersSpringContextCustomizerFactory,com.rs.money.vpos.config.\
+    KafkaTestContainersSpringContextCustomizerFactory
